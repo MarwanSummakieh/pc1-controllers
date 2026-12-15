@@ -304,11 +304,11 @@ class Router:
         # Only the kernel fixture opts in to synthetic physical sources.
         self.allow_uinput_sources = allow_uinput_sources
         runtime = directory or os.environ.get("XDG_RUNTIME_DIR", f"/run/user/{os.getuid()}")
-        self.directory = Path(runtime) / "marwanos/controller"
+        self.directory = Path(runtime) / "pc1/controller"
         self.directory.mkdir(parents=True, exist_ok=True, mode=0o700)
         os.chmod(self.directory, 0o700)
         state = Path(directory) if directory else Path(os.environ.get("XDG_STATE_HOME", str(Path.home() / ".local/state")))
-        self.slots_path = state / "marwanos/controller/slots.json"
+        self.slots_path = state / "pc1/controller/slots.json"
         try:
             identities = json.loads(self.slots_path.read_text())
             if not isinstance(identities, list) or not all(isinstance(x, str) for x in identities):
