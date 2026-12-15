@@ -6,12 +6,12 @@ games a gated virtual controller, so the console shell always keeps Home and Sha
 ## What it is
 
 PC1 is a controller-only console OS (see
-[MarwanOS](https://github.com/MarwanSummakieh/MarwanOS)). Games must not see
+[pc1-os](https://github.com/MarwanSummakieh/pc1-os)). Games must not see
 controller input while the player is in the shell's menus, and the shell must
 always be able to take the pad back. `router.py` sits between the hardware and
 everything else to enforce that.
 
-MarwanOS carries a pinned copy of these files at the same paths, recorded in its
+pc1-os carries a pinned copy of these files at the same paths, recorded in its
 `pc1-components.json`. That is why the source lives under `os/files/...`.
 
 ## How it works
@@ -39,7 +39,7 @@ Python 3 standard library only (evdev and uinput through `ioctl`), Linux.
 
 | Path | Purpose |
 |---|---|
-| `os/files/usr/lib/marwanos/controller/router.py` | The input broker |
+| `os/files/usr/lib/pc1/controller/router.py` | The input broker |
 | `tests/test_controller_router.py` | Unit tests for routing policy and read recovery |
 | `tests/controller_kernel.py` | Real evdev/uinput acceptance; run as root in a Linux test VM |
 | `tests/vm_controller.py`, `tests/installer_controller_*.py` | Gamepad fixtures for VM and installer testing |
@@ -56,8 +56,8 @@ run by hand; see the docstrings at the top of each file.
 ## Status
 
 Part of the [PC1 project](https://github.com/users/MarwanSummakieh/projects/3).
-Split out of MarwanOS on 2026-10-06; the exported implementation includes the
-2026-10-05 work from MarwanOS commit `a634e6ce3001f197524daa8cf357b160383890db`.
+Split out of pc1-os on 2026-10-06; the exported implementation includes the
+2026-10-05 work from pc1-os commit `a634e6ce3001f197524daa8cf357b160383890db`.
 Verified in VMs; physical controller acceptance is still pending.
 
 ## License

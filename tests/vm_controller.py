@@ -247,7 +247,7 @@ def main():
     parser.add_argument("value", nargs="?", type=float)
     parser.add_argument("--socket", default=SOCKET)
     parser.add_argument("--duration", type=float)
-    parser.add_argument("--router", default="/usr/lib/marwanos/controller/router.py")
+    parser.add_argument("--router", default="/usr/lib/pc1/controller/router.py")
     parser.add_argument("--fixture-name", default=NAME)
     parser.add_argument("--evidence", default="/tmp/pc1-vm-controller.jsonl")
     parser.add_argument("--lifetime", type=float, default=1800)

@@ -22,8 +22,8 @@ triggers and rumble to its own application slot. The first slot drives ordinary
 PC1 navigation; Guide and Share/View from any slot open the appliance menu.
 
 Slot identities are saved atomically in
-`$XDG_STATE_HOME/marwanos/controller/slots.json` (normally
-`~/.local/state/marwanos/controller/slots.json`). A device serial or unique ID is
+`$XDG_STATE_HOME/pc1/controller/slots.json` (normally
+`~/.local/state/pc1/controller/slots.json`). A device serial or unique ID is
 preferred, then its physical USB location. DualSense's unique MAC is independent
 of USB/Bluetooth bus and firmware version. Pads without a unique ID need the same
 USB port to preserve their identity; a device exposing neither identifier nor

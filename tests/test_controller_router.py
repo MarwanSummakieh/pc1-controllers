@@ -11,7 +11,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 SPEC = importlib.util.spec_from_file_location("controller_router", Path(__file__).resolve().parents[1] /
-    "os/files/usr/lib/marwanos/controller/router.py")
+    "os/files/usr/lib/pc1/controller/router.py")
 router = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(router)
 
